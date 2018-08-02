@@ -20,3 +20,6 @@
  * PCB Layout
  * iOS/Android App (in Unity maybe?)
 
+## Chip Selections
+* BLE - BGM121 Silicon Labs
+* UP - Cortex M0 
