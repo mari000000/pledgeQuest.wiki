@@ -22,4 +22,6 @@
 
 ## Chip Selections
 * BLE - BGM121 Silicon Labs
-* UP - Cortex M0 
+* UP - CC2640R2F TI
+  * Cortex M3
+  * BLE SoC
